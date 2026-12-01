@@ -9,7 +9,7 @@ leanOptions = [
 [[require]]
 name = "HexTruncatedSeries"
 git = "https://github.com/leanprover/hex-truncated-series.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
